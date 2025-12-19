@@ -1,0 +1,1 @@
+If you’re looking for _**[Marital Counseling in Conroe](https://drsamanthamorel.com/)**_, Samantha Morel, PhD, LLC offers compassionate, evidence-based support to help couples strengthen communication, rebuild trust, resolve conflict, and reconnect emotionally for a healthier, more fulfilling relationship.
